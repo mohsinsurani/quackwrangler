@@ -367,7 +367,7 @@
     "@e965/xlsx": "^0.20.3"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/vscode": "1.85.0",
     "@typescript-eslint/eslint-plugin": "^8.74.0",
     "@typescript-eslint/parser": "^8.74.0",
@@ -378,10 +378,10 @@
     "eslint-plugin-import": "^2.31.0",
     "eslint-plugin-react-hooks": "^7.1.1",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.2",
-    "playwright-core": "^1.65.1",
-    "prettier": "^3.10.1",
-    "tsx": "^4.23.15",
+    "lint-staged": "^17.7.0",
+    "playwright-core": "^1.66.0",
+    "prettier": "^3.10.2",
+    "tsx": "^4.23.16",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
   },
